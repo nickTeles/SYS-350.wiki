@@ -60,3 +60,22 @@ put the domain name and username and password in
 
 Reboot
 
+Go to that same section and select the domain that was just added
+
+hit set as default
+
+Go to groups and add name-adm to the administrators group
+
+# Screenshots
+
+![](https://user-images.githubusercontent.com/54775517/151206773-38e7a08d-adf1-47e5-8e4b-61576435d68d.png)
+
+![](https://user-images.githubusercontent.com/54775517/151684445-79abe657-7bc2-4cd5-819c-8cc336982db9.png)
+
+![](https://user-images.githubusercontent.com/54775517/151912482-3b6201a6-5c33-4e2e-aaab-964bbfb401ef.png)
+
+![](https://user-images.githubusercontent.com/54775517/151912532-8d1eac63-653e-4d91-84b9-de6c15ddbaff.png)
+
+![](https://user-images.githubusercontent.com/54775517/151913138-5115de9c-db34-47d6-b9dd-60f86858a7d8.png)
+
+![](https://user-images.githubusercontent.com/54775517/151914779-079cdbe7-9369-4663-ab1c-cdfdbd5da4f6.png)
