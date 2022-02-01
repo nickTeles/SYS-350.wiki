@@ -18,6 +18,8 @@ Create a Domain Controller from that
 
 create a new forest with name.local
 
+Most default options are fine
+
 open domain users and computers and go to the users folder
 
 create a named domain admin
