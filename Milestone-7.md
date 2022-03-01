@@ -6,6 +6,14 @@ The rest of the install was the same as any other Xubuntu install just using def
 
 Use nmtui to set the static ip once everything is installed
 
+for the system I used, it was:
+
+IP Address: 192.168.1.247/24
+
+Default Gateway: 192.168.1.250
+
+DNS: 8.8.8.8
+
 run `sudo apt update` to check for updates and `sudo apt upgrade` to install them
 
 # Install Chrome Remote Desktop
@@ -37,6 +45,10 @@ output should look like:
 `sudo snap get microstack config.credentials.keystone-password`
 
 navigate to https://10.20.20.1
+
+login with admin and the password generated
+
+After navigating to there, to to settings and change the password so it is memorable
 
 # Screenshots
 
