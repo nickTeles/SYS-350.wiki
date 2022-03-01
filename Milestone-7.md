@@ -56,3 +56,7 @@ After navigating to there, to to settings and change the password so it is memor
 
 ![image](https://user-images.githubusercontent.com/54775517/156214093-6bcb8772-fc85-4e54-9fe2-dabba218a968.png)
 
+# Reflection
+
+This was much easier than what we have done in class before since I have installed many different operating systems on many different machines using USB drives so everything felt very comfortable and natural to me.  The one thing that caught me off guard was the graphics issue.  That was solved by just used the safe graphics option but reappeared when I rebooted after installing Xubuntu.  I figured out that the fix for it was unplugging and replugging the hdmi cable and changing the resolution from 1920x1080 which is a 16:9 aspect ratio to a resolution that was 16:10 since 1920x1080 was the highest resolution and I could not just use the monitor's native resolution of 2560x1440.  Everything else went smoothly as long as I ran the commands in the correct order (which I missed a command or 2 once or twice while doing this lab).
+
