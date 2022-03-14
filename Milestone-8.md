@@ -132,3 +132,36 @@ Download the images locally first before running the next command and change the
 
 ![image](https://user-images.githubusercontent.com/54775517/158267884-02fbf774-5e90-4b28-b233-9f8ce90e749d.png)
 
+# Tutorial 6
+
+## Managing Domains
+
+`openstack --insecure domain create --description "My domain" mydomain`
+
+`openstack --insecure domain list`
+
+![image](https://user-images.githubusercontent.com/54775517/158269765-0504da78-9841-4e49-beeb-1f717840a7a4.png)
+
+`openstack --insecure user create --domain mydomain --password admin admin`
+
+`openstack --insecure role add --domain mydomain --user-domain mydomain --user admin admin`
+
+![image](https://user-images.githubusercontent.com/54775517/158270571-e1447493-b1e7-4e42-8b1a-24fea67f1922.png)
+
+`openstack --insecure role create _member_`
+
+`openstack --insecure role list`
+
+![image](https://user-images.githubusercontent.com/54775517/158272076-6cc48b9f-7e58-4adb-8bad-1573fc4a0d82.png)
+
+
+
+## Manage Roles
+
+## Manage Projects
+
+## Manage Users and Groups
+
+## Manage Membership and Assignments
+
+## Finish Setting up Admin User
