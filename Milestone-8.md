@@ -46,6 +46,8 @@ No screenshot for this.  Prints out the password and I already did this in the p
 
 `openstack --insecure server list`
 
+![image](https://user-images.githubusercontent.com/54775517/158260712-7d13f2d5-ce66-416d-a400-c28ffd0d4e2f.png)
+
 # Tutorial 3
 
 ## List OpenStack Services
@@ -83,4 +85,20 @@ No screenshot for this.  Prints out the password and I already did this in the p
 `openstack --insecure volume list`
 
 The output for this command was empty
+
+# Tutorial 4
+
+## Navigate Project Menu
+
+![image](https://user-images.githubusercontent.com/54775517/158262607-ae29459e-d408-40de-95b8-c03a0cbb27bb.png)
+
+## Navigate Admin Menu
+
+![image](https://user-images.githubusercontent.com/54775517/158262812-d555b83a-348c-469d-83d8-cd7d49f317b0.png)
+
+## Navigate Identity Menu
+
+![image](https://user-images.githubusercontent.com/54775517/158263430-1b07f9d5-712e-411e-a69d-5c3933248538.png)
+
+# Tutorial 5
 
