@@ -102,3 +102,33 @@ The output for this command was empty
 
 # Tutorial 5
 
+## Manage Images
+
+Download the images locally first before running the next command and change the file name and directory to whatever the image location and name is
+
+`openstack --insecure image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --public 20.04`
+
+![image](https://user-images.githubusercontent.com/54775517/158265304-64017dfd-76c9-4749-a899-da58224a9bb3.png)
+
+`openstack --insecure image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/bionic-server-cloudimg-amd64.img --private 18.04`
+
+![image](https://user-images.githubusercontent.com/54775517/158265503-002d9064-73f6-42d5-b052-c267f437b612.png)
+
+`openstack --insecure image list`
+
+![image](https://user-images.githubusercontent.com/54775517/158266579-f87f19d5-a544-4873-928b-354c856df7cd.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158267318-570fc094-2e8f-456d-9449-f19a01ab43c5.png)
+
+## Manage Flavors
+
+`openstack --insecure flavor create --ram 1024 --disk 10 --vcpus 1 myflavor`
+
+![image](https://user-images.githubusercontent.com/54775517/158267510-378681d1-1744-471f-8934-d0c18381abcb.png)
+
+`openstack --insecure flavor list`
+
+![image](https://user-images.githubusercontent.com/54775517/158267691-89f8d54b-cc1f-4b59-9277-eecb585cc9bc.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158267884-02fbf774-5e90-4b28-b233-9f8ce90e749d.png)
+
