@@ -48,3 +48,39 @@ No screenshot for this.  Prints out the password and I already did this in the p
 
 # Tutorial 3
 
+## List OpenStack Services
+
+`openstack --insecure catalog list`
+
+![image](https://user-images.githubusercontent.com/54775517/158257622-cc2310cf-47c3-49a3-81ef-224f2b9c05c5.png)
+
+## Explore Keystone Service
+
+`openstack --insecure user list`
+
+![image](https://user-images.githubusercontent.com/54775517/158257771-a27980b9-6de5-432a-97bd-f1bb38bd8d7a.png)
+
+## Glance Service
+
+`openstack --insecure image list`
+
+![image](https://user-images.githubusercontent.com/54775517/158257903-7db7ed9d-d157-481b-81e1-e84295c64034.png)
+
+## Neutron Service
+
+`openstack --insecure network list`
+
+![image](https://user-images.githubusercontent.com/54775517/158258028-b71262e4-9e5b-4102-90ad-8c42c9d3aac7.png)
+
+## Nova Service
+
+`openstack --insecure hypervisor list`
+
+![image](https://user-images.githubusercontent.com/54775517/158258471-0650910f-6988-40ca-bce5-c1697ea46c0a.png)
+
+## Cinder Service
+
+`openstack --insecure volume list`
+
+The output for this command was empty
+
