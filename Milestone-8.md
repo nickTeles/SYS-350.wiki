@@ -36,3 +36,13 @@ No screenshot for this.  Prints out the password and I already did this in the p
 
 ![image](https://user-images.githubusercontent.com/54775517/158230608-ea05cee8-6f50-4e4e-be83-0d5bc170a199.png)
 
+## Setup OpenStack Client
+
+`sudo snap unalias openstack`
+
+`sudo snap install openstackclients`
+
+`source ~/Downloads/admin-openrc.sh`
+
+`openstack --insecure server list`
+
