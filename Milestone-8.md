@@ -291,15 +291,45 @@ Nothing to screenshot
 
 # Tutorial 9
 
-## Credentials
-
 ## Launch Instances
+
+`openstack --insecure server create --flavor myflavor --image 20.04 --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance`
+
+CLI was throwing error codes so I did this through the web client
+
+![image](https://user-images.githubusercontent.com/54775517/158291395-b10b4d7a-9bdf-4c53-b129-464e15f4b0ee.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158291447-3c6bb288-5dff-4f14-9bf1-287a980a1570.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158291493-2c393c1d-406f-4cfe-a129-29fb9c628062.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158291603-0a38f917-9539-459c-a1de-4bcbcadb4bba.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158291663-343ec2c2-1bdb-46af-acb2-3dcde565baeb.png)
+
+![image](https://user-images.githubusercontent.com/54775517/158291780-e0165ccf-68a1-412b-95f5-cacafa854870.png)
 
 ## Associate Floating IP
 
+![image](https://user-images.githubusercontent.com/54775517/158292890-6a0b635c-9cb7-46c0-98bc-32d4233765e6.png)
+
 ## Attatch Security Group
 
+`chmod 0400 /home/USER/Downloads/mykeypair.pem`
+
+`IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`
+
+`ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP`
+
+`openstack --insecure server add security group myinstance-1 mysecuritygroup`
+
+![image](https://user-images.githubusercontent.com/54775517/158293355-93f64f8d-8730-4e7c-a81b-dd1749f9a791.png)
+
 ## Access Instances
+
+`IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`
+
+`ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP`
 
 ## Delete Instances
 
