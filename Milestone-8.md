@@ -148,20 +148,84 @@ Download the images locally first before running the next command and change the
 
 ![image](https://user-images.githubusercontent.com/54775517/158270571-e1447493-b1e7-4e42-8b1a-24fea67f1922.png)
 
+`sudo bash -c 'cat > /var/snap/microstack/common/etc/horizon/local_settings.d/_10_enable_multidomain_support.py' << EOF`
+
+`OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = True`
+
+`EOF`
+
+`sudo snap restart microstack.horizon-uwsgi`
+
+## Manage Roles
+
 `openstack --insecure role create _member_`
 
 `openstack --insecure role list`
 
 ![image](https://user-images.githubusercontent.com/54775517/158272076-6cc48b9f-7e58-4adb-8bad-1573fc4a0d82.png)
 
-
-
-## Manage Roles
-
 ## Manage Projects
+
+`openstack --insecure project create --domain mydomain myproject`
+
+`openstack --insecure project list --domain mydomain`
+
+![image](https://user-images.githubusercontent.com/54775517/158279774-1ccf6d2b-ef06-4135-8d50-1fbf6e5bfded.png)
 
 ## Manage Users and Groups
 
+`openstack --insecure user create --domain mydomain --password mypassword myuser`
+
+`openstack --insecure user list --domain mydomain`
+
+![image](https://user-images.githubusercontent.com/54775517/158280598-ae5fdeda-f2ba-4877-9177-5185e7aff800.png)
+
+`openstack --insecure group create --domain mydomain mygroup`
+
+`openstack --insecure group list --domain mydomain`
+
+![image](https://user-images.githubusercontent.com/54775517/158280725-d7f9e6c1-8726-49bb-8b52-0eecea82bbec.png)
+
 ## Manage Membership and Assignments
 
+`openstack --insecure group add user --group-domain mydomain --user-domain mydomain mygroup myuser`
+
+`openstack --insecure role add --project myproject --project-domain mydomain --group mygroup member`
+
+Neither of these commands have any output to show in a screenshot
+
 ## Finish Setting up Admin User
+
+`openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain member`
+
+`openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin`
+
+Neither of these commands have any output to show in a screenshot
+
+# Tutorial 7
+
+## Enable Multi-tenacy
+
+Enabled by default
+
+## Switch to the User Account
+
+![image](https://user-images.githubusercontent.com/54775517/158287075-49f6d18e-ae99-4b8f-b54c-7d13e4c34a9e.png)
+
+
+## Manage Global Resources
+
+`openstack --insecure image list`
+
+![image](https://user-images.githubusercontent.com/54775517/158287165-01d856e1-ef38-472d-a897-2bbf6ed0d4e1.png)
+
+## Manage Tenant Resources
+
+`openstack --insecure keypair create --private-key ~/Downloads/mykeypair.pem --type ssh mykeypair`
+
+`openstack --insecure keypair list`
+
+![image](https://user-images.githubusercontent.com/54775517/158287319-82abbb04-198c-4015-992d-7b8141cbd9cf.png)
+
+# Tutorial 8
+
