@@ -229,3 +229,34 @@ Enabled by default
 
 # Tutorial 8
 
+## Credentials
+
+`source ~/Downloads/myproject-openrc.sh`
+
+Type the user's password in when prompted
+
+Nothing to screenshot
+
+## Display Network Topology
+
+![image](https://user-images.githubusercontent.com/54775517/158289391-40576bd7-e1e1-4598-8dd1-33a1343e03cc.png)
+
+## Manage Networks and Subnets
+
+`openstack --insecure network create mynetwork`
+
+`openstack --insecure network list`
+
+![image](https://user-images.githubusercontent.com/54775517/158289512-92515715-fcce-4a96-93ba-45b6de20a03f.png)
+
+`openstack --insecure subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`
+
+`openstack --insecure subnet list`
+
+![image](https://user-images.githubusercontent.com/54775517/158289618-18eff2fd-b77f-4d83-8de4-75e9028ea134.png)
+
+## Manage Routers
+
+## Manage Floating IPs
+
+## Manage Security Groups
