@@ -351,3 +351,7 @@ There is no output for this command
 `sudo reboot`
 
 ![image](https://user-images.githubusercontent.com/54775517/158303528-854d6ef1-77f1-4b5c-939c-d42e369247e8.png)
+
+# Video
+
+[Video](https://drive.google.com/file/d/1UP2UhYcoqlQVKkRj3Xbc3gg141howW1l/view?usp=sharing)
