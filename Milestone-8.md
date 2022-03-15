@@ -257,6 +257,49 @@ Nothing to screenshot
 
 ## Manage Routers
 
+`openstack --insecure router create myrouter`
+
+`openstack --insecure router list`
+
+![image](https://user-images.githubusercontent.com/54775517/158289846-7f437905-1da2-4be0-948e-ba107c8b415f.png)
+
+`openstack --insecure router set --external-gateway external myrouter`
+
+`openstack --insecure router add subnet myrouter mysubnet`
+
 ## Manage Floating IPs
 
+`openstack --insecure floating ip create external`
+
+`openstack --insecure floating ip list`
+
+![image](https://user-images.githubusercontent.com/54775517/158290153-18d8cf7e-26d1-4e60-ba4a-bb11bdb4b9ff.png)
+
 ## Manage Security Groups
+
+`openstack --insecure security group create mysecuritygroup`
+
+`openstack --insecure security group list`
+
+![image](https://user-images.githubusercontent.com/54775517/158290411-4931140b-c3b6-45f7-b2f7-f01a07a5d569.png)
+
+`openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup`
+
+`openstack --insecure security group rule list mysecuritygroup`
+
+![image](https://user-images.githubusercontent.com/54775517/158290549-b2ecb6f4-9363-487c-83cd-e6968e947cd2.png)
+
+# Tutorial 9
+
+## Credentials
+
+## Launch Instances
+
+## Associate Floating IP
+
+## Attatch Security Group
+
+## Access Instances
+
+## Delete Instances
+
