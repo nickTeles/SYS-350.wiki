@@ -331,5 +331,23 @@ CLI was throwing error codes so I did this through the web client
 
 `ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP`
 
+![image](https://user-images.githubusercontent.com/54775517/158302452-e6077012-1d44-4ea6-9adb-5ee75d437333.png)
+
 ## Delete Instances
 
+`openstack --insecure server delete myinstance-2`
+
+There is no output for this command
+
+# Tutorial 12
+
+## Uninstall MicroStack
+
+`sudo snap stop microstack`
+`sudo snap remove --purge microstack`
+`sudo snap remove --purge openstackclients`
+`rm -rf ~/snap/microstack/`
+`rm -rf ~/snap/openstackclients/`
+`sudo reboot`
+
+![image](https://user-images.githubusercontent.com/54775517/158303528-854d6ef1-77f1-4b5c-939c-d42e369247e8.png)
