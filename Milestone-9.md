@@ -9,3 +9,7 @@
 ![image](https://user-images.githubusercontent.com/54775517/160633361-3603c542-856d-4843-9c4d-cfde0cf60ed4.png)
 
 ![image](https://user-images.githubusercontent.com/54775517/160637902-30d213a4-7c21-45b7-b51a-90da8484ba8c.png)
+
+# Tech Journal
+
+I looked back at milestones 7 and 8 in order to setup most of this lab.  I did have to run `sysctl -w net.ipv4.ip_forward=1` in order to get the ping working so any instances could access the internet.  Some things such as key pairs I did have to do in the web interface since for some reason whatever the last flag is it would try to say that what I was trying to name it was in the flag which I was not a fan of.  I very much prefer doing things in the command line than anywhere else.
